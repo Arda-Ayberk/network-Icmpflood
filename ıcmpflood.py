@@ -1,7 +1,7 @@
 from scapy.all import IP, ICMP, send
 import time
 
-target_ip = "192.168.1.100"  # Test makinenizin IP'si
+target_ip = "192.168.1.100"  # Test makinesinin IP'si
 
 for i in range(10):
     packet = IP(dst=target_ip) / ICMP()
